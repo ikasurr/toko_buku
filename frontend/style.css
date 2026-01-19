@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: "Chaparral Pro";
+  margin: 0;
+  background: linear-gradient(135deg, #0a1d37, #102a54);
+  color: #1e293b;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background: #0a1d37;
+  color: white;
+  padding: 16px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  padding: 30px;
+}
+
+/* ================= CARD ================= */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ================= LOGIN ================= */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-card {
+  background: white;
+  padding: 30px;
+  width: 340px;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* ================= INPUT ================= */
+input {
+  font-family: "Candara";
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0a1d37;
+}
+
+/* ================= BUTTON ================= */
+button {
+  font-family: "Candara";
+  background: #0a1d37;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #142f5c;
+}
+
+.btn-danger {
+  background: #dc2626;
+}
+
+.btn-danger:hover {
+  background: #b91c1c;
+}
+
+.btn-secondary {
+  background: #64748b;
+}
+
+.btn-secondary:hover {
+  background: #475569;
+}
+
+/* ================= TABLE ================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+thead {
+  background: #0a1d37;
+  color: white;
+}
+
+th,
+td {
+  padding: 12px;
+  vertical-align: middle; /* tengah atas-bawah */
+}
+
+/* semua kolom kecuali Nama ke tengah */
+th:not(:first-child),
+td:not(:first-child) {
+  text-align: center;
+}
+
+/* Nama buku tetap kiri */
+td:first-child {
+  text-align: left;
+}
+
+/* baris */
+tbody tr:nth-child(even) {
+  background: #f1f5f9;
+}
+
+tbody tr:hover {
+  background: #e2e8f0;
+}
+
+/* kolom aksi tombol center */
+td:last-child {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+  .container {
+    padding: 15px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
+.icon-x {
+  color: #dc2626;
+  font-size: 22px;
+  cursor: not-allowed;
+}
+.x-icon {
+  color: red;
+  font-weight: bold;
+  font-size: 29px;
+}

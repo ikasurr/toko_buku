@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1768813753,
+        "nama": "Cantik Itu Luka",
+        "harga": 89000,
+        "stok": 9
+    },
+    {
+        "id": 1768814690,
+        "nama": "Hujan",
+        "harga": 90000,
+        "stok": 7
+    },
+    {
+        "id": 1768818621,
+        "nama": "Laut Bercerita",
+        "harga": 120000,
+        "stok": 17
+    },
+    {
+        "id": 1768835829,
+        "nama": "Logika Asa",
+        "harga": 87000,
+        "stok": 8
+    }
+]

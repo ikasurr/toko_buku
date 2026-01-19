@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard Toko Buku</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body
+    onload="
+      cekLogin();
+      getBuku();
+    "
+  >
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <h2>Toko Buku Kita</h2>
+      <div class="nav-right">
+        <span id="userInfo"></span>
+        <button onclick="logout()" class="btn-danger">Logout</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- DATA BUKU -->
+      <div class="card">
+        <div class="card-header">
+          <h3>Data Buku</h3>
+          <button onclick="toggleFormTambah()">+ Tambah Buku</button>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Nama</th>
+              <th>Harga</th>
+              <th>Stok</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="bukuList"></tbody>
+        </table>
+      </div>
+
+      <!-- FORM TAMBAH -->
+      <div id="formAdmin" class="card" style="display: none">
+        <h3>Tambah Buku</h3>
+        <input id="nama" placeholder="Nama Buku" />
+        <input id="harga" type="number" placeholder="Harga" />
+        <input id="stok" type="number" placeholder="Stok" />
+        <div class="form-action">
+          <button onclick="tambahBuku()">Simpan</button>
+          <button class="btn-secondary" onclick="toggleFormTambah()">
+            Batal
+          </button>
+        </div>
+      </div>
+
+      <!-- FORM EDIT -->
+      <div id="formEdit" class="card" style="display: none">
+        <h3>Edit Buku</h3>
+
+        <input type="hidden" id="edit_id" />
+        <input id="edit_nama" placeholder="Nama Buku" />
+        <input id="edit_harga" type="number" placeholder="Harga" />
+        <input id="edit_stok" type="number" placeholder="Stok" />
+
+        <div class="form-action">
+          <button onclick="updateBuku()">Update</button>
+          <button class="btn-secondary" onclick="batalEdit()">Batal</button>
+        </div>
+
+        <p id="editMsg"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
